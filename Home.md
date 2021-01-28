@@ -10,15 +10,15 @@
 
 1. Clone the repository.
 2. Unzip The folder.
-3. Open directory: PinyinGen > ChinesePinyin > Release
-4. Run ChinesePinyin.exe
+3. Open directory: PinyinGen > ChinesePionyinConvertorApp > Release
+4. Run ChinesePionyinConvertorApp.exe
 
 ## **How to Use**
 
 
-1. Open the Program. The program will open in command prompt. User interface coming soon
-2. Type your pinyin. You need to put a space in between EVERY character. Currently only lower case is supported. EX: zhe4 jiu4 shi4 nin2 shi3 yong4
-3. Press Enter
+1. Open the Program.
+2. Type in your pinyin with numbers. NOTE: You must have characters between EVERY character. ex: ni3 hao3.
+3. Press the _**"Convert"**_ Button
 4. Copy your pinyin.
 
 
